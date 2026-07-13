@@ -6,6 +6,12 @@ Pets animados personalizados para o Codex. Este repositório começa com o pet *
 
 ## Neymar
 
+### Pré-visualizações
+
+![Neymar em idle](docs/screenshots/neymar-idle.png)
+![Neymar de frente](docs/screenshots/neymar-front.png)
+![Neymar correndo](docs/screenshots/neymar-running.png)
+
 | Campo | Valor |
 |---|---|
 | ID | `neymar` |
