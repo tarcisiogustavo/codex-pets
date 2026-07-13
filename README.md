@@ -8,6 +8,8 @@ Pets animados personalizados para o Codex. Este repositório começa com o pet *
 
 ### Pré-visualizações
 
+![Neymar animated preview](docs/neymar-demo.gif)
+
 ![Neymar em idle](docs/screenshots/neymar-idle.png)
 ![Neymar de frente](docs/screenshots/neymar-front.png)
 ![Neymar correndo](docs/screenshots/neymar-running.png)
