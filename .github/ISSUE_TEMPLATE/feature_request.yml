@@ -1,0 +1,19 @@
+name: Novo pet ou melhoria
+description: Sugira um novo pet ou uma melhoria de um pet existente.
+title: "[Ideia] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposta
+      description: Explique o pet ou a melhoria e o motivo.
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: Referências e direitos
+      description: Informe a origem das referências e qualquer autorização relevante.
+    validations:
+      required: true

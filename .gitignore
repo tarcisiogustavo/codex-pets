@@ -1,0 +1,26 @@
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Ambientes e caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# QA e geração local
+qa/
+previews/
+generated_images/
+*.tmp
+*.log
+
+# Pets fora do escopo inicial deste repositório
+/glispet/
+
+# Segredos locais
+.env
+.env.*
+!.env.example
