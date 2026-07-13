@@ -53,6 +53,14 @@ O código e a documentação são distribuídos sob a licença MIT. O artwork do
 
 Consulte [`LICENSE`](LICENSE), [`LICENSE-ARTWORK`](LICENSE-ARTWORK) e [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
+## Release atual
+
+### v0.1.0 — Neymar
+
+- Primeiro pet publicado no projeto.
+- Atlas v2 completo para uso no Codex.
+- Manifesto, spritesheet e prévias incluídos.
+
 ## Status
 
 | Pet | Status |
