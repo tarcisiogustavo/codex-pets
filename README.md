@@ -1,72 +1,72 @@
 # Pets for Codex
 
-Pets animados personalizados para o Codex. Este repositório começa com o pet **Neymar**, um mascote de futebol inspirado em elementos visuais brasileiros e preparado para o formato de sprites v2 do Codex.
+Custom animated pets for Codex. This repository starts with **Neymar**, a football-inspired mascot prepared for the Codex v2 sprite format.
 
-> Projeto independente e não oficial. Não é afiliado, patrocinado ou endossado por Neymar, seus representantes, clubes, federações ou marcas mencionadas por associação temática.
+> Independent and unofficial project. Not affiliated with, sponsored by, or endorsed by Neymar, his representatives, clubs, federations, or any associated brands.
 
 ## Neymar
 
-### Pré-visualizações
+### Previews
 
 ![Neymar animated preview](docs/neymar-demo.gif)
 
-![Neymar em idle](docs/screenshots/neymar-idle.png)
-![Neymar de frente](docs/screenshots/neymar-front.png)
-![Neymar correndo](docs/screenshots/neymar-running.png)
+![Neymar idle](docs/screenshots/neymar-idle.png)
+![Neymar front](docs/screenshots/neymar-front.png)
+![Neymar running](docs/screenshots/neymar-running.png)
 
-| Campo | Valor |
+| Field | Value |
 |---|---|
 | ID | `neymar` |
-| Versão do sprite | `2` |
-| Formato | WebP |
-| Atlas | 8 colunas × 11 linhas |
-| Célula | 192 × 208 px |
-| Tamanho total | 1536 × 2288 px |
+| Sprite version | `2` |
+| Format | WebP |
+| Atlas | 8 columns x 11 rows |
+| Cell | 192 x 208 px |
+| Total size | 1536 x 2288 px |
 
-Arquivos do pet:
+Pet files:
 
-- [`neymar/pet.json`](neymar/pet.json) — manifesto do pet.
-- [`neymar/spritesheet.webp`](neymar/spritesheet.webp) — atlas de animações.
+- [`neymar/pet.json`](neymar/pet.json) - pet manifest.
+- [`neymar/spritesheet.webp`](neymar/spritesheet.webp) - animation atlas.
 
-## Instalação local
+## Local installation
 
-O diretório `neymar/` pode ser copiado para a pasta de pets personalizados do Codex:
+Copy the `neymar/` directory to the custom pets directory used by Codex:
 
 ```text
 <CODEX_HOME>/pets/neymar/
 ```
 
-O manifesto e o spritesheet devem permanecer juntos, com os nomes originais.
+Keep the manifest and spritesheet together with their original filenames.
 
-## Regras do projeto
+## Project rules
 
-1. Um pet por diretório, sempre com `pet.json` e `spritesheet.webp`.
-2. O manifesto deve declarar `spriteVersionNumber: 2` e apontar para o arquivo real do atlas.
-3. O atlas final deve medir 1536×2288 px, com células de 192×208 px.
-4. Não incluir logos, textos, marcas registradas ou material de terceiros sem autorização.
-5. Pets inspirados em pessoas reais devem ser descritos como interpretações não oficiais e não podem sugerir endosso.
-6. Alterações visuais devem preservar transparência, identidade, legibilidade em tamanho pequeno e as 9 animações padrão mais as 16 direções de olhar.
-7. Arquivos gerados, previews temporários e credenciais nunca devem ser commitados.
-8. Toda contribuição deve passar pela checklist de validação e por revisão antes do merge.
+1. One pet per directory, always including `pet.json` and `spritesheet.webp`.
+2. The manifest must declare `spriteVersionNumber: 2` and point to the actual atlas file.
+3. The final atlas must be 1536 x 2288 px, using 192 x 208 px cells.
+4. Do not include logos, text, trademarks, or third-party material without permission.
+5. Pets inspired by real people must be described as unofficial interpretations and must not suggest endorsement.
+6. Visual changes must preserve transparency, identity, small-size readability, and the 9 standard animations plus 16 look directions.
+7. Generated files, temporary previews, and credentials must never be committed.
+8. Every contribution must pass validation and review before merging.
 
-## Licença
+## License
 
-O código e a documentação são distribuídos sob a licença MIT. O artwork dos pets, incluindo spritesheets e referências, é distribuído sob Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0), salvo indicação contrária no diretório do pet.
+Code and documentation are distributed under the MIT License. Pet artwork, including spritesheets and references, is distributed under the Creative Commons Attribution-NonCommercial 4.0 International license (CC BY-NC 4.0), unless a different notice exists in the relevant pet directory.
 
-Consulte [`LICENSE`](LICENSE), [`LICENSE-ARTWORK`](LICENSE-ARTWORK) e [`CONTRIBUTING.md`](CONTRIBUTING.md).
+See [`LICENSE`](LICENSE), [`LICENSE-ARTWORK`](LICENSE-ARTWORK), and [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
-## Release atual
+## Current release
 
-### v0.1.0 — Neymar
+### v0.1.0 - Neymar
 
-- Primeiro pet publicado no projeto.
-- Atlas v2 completo para uso no Codex.
-- Manifesto, spritesheet e prévias incluídos.
+- First pet published in the project.
+- Complete v2 atlas for Codex.
+- Manifest, spritesheet, previews, and validation workflow included.
 
 ## Status
 
 | Pet | Status |
 |---|---|
-| Neymar | Disponível — v2 |
+| Neymar | Available - v2 |
 
-Novos pets serão adicionados em diretórios próprios, sem alterar os arquivos de outro pet sem motivo explícito.
+New pets will be added in their own directories without changing another pet's files unless explicitly required.

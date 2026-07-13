@@ -1,25 +1,25 @@
-name: Problema em um pet
-description: Relate um erro visual, de manifesto ou de empacotamento.
+name: Pet issue
+description: Report a visual, manifest, or packaging problem.
 title: "[Bug] "
 labels: [bug]
 body:
   - type: input
     id: pet
     attributes:
-      label: Pet afetado
+      label: Affected pet
       placeholder: neymar
     validations:
       required: true
   - type: textarea
     id: problem
     attributes:
-      label: O que aconteceu?
-      description: Inclua a animação, direção ou arquivo afetado.
+      label: What happened?
+      description: Include the animation, direction, or affected file.
     validations:
       required: true
   - type: textarea
     id: reproduction
     attributes:
-      label: Como reproduzir
+      label: Steps to reproduce
     validations:
       required: true

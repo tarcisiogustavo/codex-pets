@@ -1,5 +1,5 @@
-# Segurança e procedência
+# Security and provenance
 
-Não envie tokens, credenciais, dados pessoais ou arquivos fora do escopo do pet.
+Do not submit tokens, credentials, personal data, or files outside the pet's scope.
 
-Problemas de segurança, exposição acidental de dados ou dúvidas sobre procedência de assets devem ser reportados privadamente aos mantenedores, sem abrir uma issue pública com informações sensíveis.
+Report security issues, accidental data exposure, or asset provenance concerns privately to the maintainers. Do not open a public issue containing sensitive information.

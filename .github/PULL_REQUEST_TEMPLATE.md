@@ -1,15 +1,15 @@
-## O que mudou?
+## What changed?
 
-<!-- Descreva o pet e os arquivos alterados. -->
+<!-- Describe the pet and the files changed. -->
 
-## Como foi validado?
+## How was it validated?
 
-- [ ] Manifesto revisado
-- [ ] Dimensões do atlas conferidas
-- [ ] Transparência conferida
-- [ ] Animações e direções revisadas visualmente
-- [ ] Nenhum logo, texto ou credencial incluído
+- [ ] Manifest reviewed
+- [ ] Atlas dimensions checked
+- [ ] Transparency checked
+- [ ] Animations and directions visually reviewed
+- [ ] No logos, readable text, or credentials included
 
-## Observações
+## Notes
 
-<!-- Inclua limitações, avisos de licença ou decisões visuais. -->
+<!-- Include limitations, license notices, or visual decisions. -->
